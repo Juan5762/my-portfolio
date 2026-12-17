@@ -1,7 +1,8 @@
-import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
-import { DevTools } from '@vitejs/devtools'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  plugins: [react(), DevTools()],
+  base: '/my-portfolio/',
+  plugins: [react(), tailwindcss()],
 })
